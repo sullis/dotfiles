@@ -88,7 +88,7 @@ alias gww98='./gradlew wrapper --no-validate-url --gradle-version=9.8.1 && ./gra
 alias gwl='./gradlew :wrapper --gradle-version latest'
 alias rcon='claude --permission-mode auto -p "resolve conflicts"'
 alias cpr='claude --permission-mode auto -p "create pr. approved. ready for review."'
-alias upr='claude --permission-mode auto -p "update pr description. approved."'
+alias upr='claude --permission-mode auto -p "update pr description. run: gh pr edit"'
 alias dbot='claude --permission-mode auto -p "This repo has open pull requests.  Tell dependabot to recreate each pull request"'
 alias pmd='./gradlew pmdTest pmdMain'
 alias fixpmd='claude --permission-mode auto -p "run pmdMain and pmdTest. fix pmd violations"'
