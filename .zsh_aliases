@@ -6,6 +6,7 @@ export JAVA_15_HOME=$(/usr/libexec/java_home -v15) 2> /dev/null
 export JAVA_17_HOME=$(/usr/libexec/java_home -v17) 2> /dev/null
 export JAVA_20_HOME=$(/usr/libexec/java_home -v20) 2> /dev/null
 export JAVA_21_HOME=$(/usr/libexec/java_home -v21) 2> /dev/null
+alias asl='aws sso login'
 alias atom='/Applications/Atom.app/Contents/Resources/app/atom.sh'
 alias java8='export JAVA_HOME=$JAVA_8_HOME'
 alias java11='export JAVA_HOME=$JAVA_11_HOME'
